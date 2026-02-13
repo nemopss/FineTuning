@@ -1,0 +1,15 @@
+timm
+torch
+torchvision
+gradio
+numpy
+pandas
+scikit-learn
+matplotlib
+pillow
+onnx
+onnxruntime
+jupyterlab
+requests
+duckduckgo_search
+onnxscript

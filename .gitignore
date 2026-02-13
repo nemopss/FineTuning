@@ -1,0 +1,57 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+bin/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environments
+venv/
+ENV/
+
+# IDEs
+.vscode/
+.idea/
+
+# OS and system files
+.DS_Store
+Thumbs.db
+
+# Project specific
+flagged/
+extracted_text.txt
+outputs/exp_*/model.onnx
+outputs/exp_*/best_model.pth
+
+# Installed libraries in root (due to manual copy or -t .)
+click/
+click-*.dist-info/
+duckduckgo_search/
+duckduckgo_search-*.dist-info/
+lxml/
+lxml-*.dist-info/
+primp/
+primp-*.dist-info/
+pypdf/
+pypdf-*.dist-info/
+typing_extensions-*.dist-info/
+typing_extensions.py
